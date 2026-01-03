@@ -1,0 +1,38 @@
+{
+  "run_id": "2026-01-03T15:43:00+07:00#BE2569#v3.0",
+  "timestamp": "2026-01-03T15:43:00+07:00",
+  "runner": {
+    "name": "canon_v3_regression_runner",
+    "version": "1.0"
+  },
+  "engine_under_test": {
+    "type": "CLI_PY",
+    "path": "CANON_CALENDAR_ENGINE_v3_executable_cli.zip",
+    "canon_version": "v3.0"
+  },
+  "spec_version": "v3.0",
+  "suite": {
+    "name": "CANON_v3_regression_suite_BE2569",
+    "rows_total": 4380,
+    "rows_tested": 4380,
+    "fixture": "BE2569_BKK_v3_baseline_fixture.csv"
+  },
+  "regression_v3": {
+    "status": "PASS",
+    "mismatches": {
+      "count": 0,
+      "unique_rows": 0,
+      "samples": []
+    }
+  },
+  "crosscheck_v2": {
+    "status": "PASS",
+    "note": "Fixture indicates v3 hour_branch_solar_th matches v2_hour_branch_th for all sampled rows (n=4380).",
+    "mismatches": {
+      "count": 0
+    }
+  },
+  "performance": {
+    "elapsed_seconds": 0.265
+  }
+}

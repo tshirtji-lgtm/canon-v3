@@ -1,0 +1,15 @@
+{
+  "canon_version": "v3.0",
+  "year_id": "BE2569",
+  "timezone": "Asia/Bangkok",
+  "longitude_deg_east": 100.5,
+  "timezone_meridian_deg": 105.0,
+  "tolerances": {
+    "hour_branch_mismatch_allowed": 0,
+    "solar_time_hh_mm_mismatch_allowed": 0,
+    "solar_offset_abs_max_diff_min": 0.05,
+    "eot_abs_max_diff_min": 0.05,
+    "julian_day_abs_max_diff": 1e-09
+  },
+  "fixture": "fixtures/BE2569_BKK_v3_baseline_fixture.csv"
+}
